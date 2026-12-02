@@ -7,17 +7,17 @@
 **Лабораторные работы:**
 |№|Название|срок|статус|
 |:--:|:---|:---:|:----:|
-|0||24.09|[0]("bachelor/sem1/informatics/lab0")|
-|1|Знакомство с Си++. Выполнение программы простой структуры|12.10|[1]("bachelor/sem1/informatics/lab1")|
-|2|Использование основных операторов языка Си|29.10|[2]("bachelor/sem1/informatics/lab2/lab2.cpp")|
-|3|Вычисление функций с использованием их разложения в степенной ряд|29.10|[3]("bachelor/sem1/informatics/lab3")|
-|4|Работа с одномерными массивами|2.11|[4]("bachelor/sem1/informatics/lab4")|
-|5|Функции и массивы|16.11|[5]("bachelor/sem1/informatics/lab5")|
-|6|Строки|16.11|[6]("bachelor/sem1/informatics/lab6")|
-|7|7.1 - Перегрузка функций в Си++, 7.2 - Функции с переменным числом параметров|16.11|[7]("bachelor/sem1/informatics/lab7")|
-|8|Блоковый ввод-вывод|23.11|[8]("bachelor/sem1/informatics/lab8")|
-|9|Строковый ввод-вывод|30.11|[9]("bachelor/sem1/informatics/lab9")|
-|10|Динамические массивы|23.11|[10]("bachelor/sem1/informatics/lab10")|
+|0||24.09|[0](bachelor/sem1/informatics/lab0)|
+|1|Знакомство с Си++. Выполнение программы простой структуры|12.10|[1](bachelor/sem1/informatics/lab1)|
+|2|Использование основных операторов языка Си|29.10|[2](bachelor/sem1/informatics/lab2/lab2.cpp)|
+|3|Вычисление функций с использованием их разложения в степенной ряд|29.10|[3](bachelor/sem1/informatics/lab3)|
+|4|Работа с одномерными массивами|2.11|[4](bachelor/sem1/informatics/lab4)|
+|5|Функции и массивы|16.11|[5](bachelor/sem1/informatics/lab5)|
+|6|Строки|16.11|[6](bachelor/sem1/informatics/lab6)|
+|7|7.1 - Перегрузка функций в Си++, 7.2 - Функции с переменным числом параметров|16.11|[7](bachelor/sem1/informatics/lab7)|
+|8|Блоковый ввод-вывод|23.11|[8](bachelor/sem1/informatics/lab8)|
+|9|Строковый ввод-вывод|30.11|[9](bachelor/sem1/informatics/lab9)|
+|10|Динамические массивы|23.11|[10](bachelor/sem1/informatics/lab10)|
 
 
 
